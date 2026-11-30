@@ -4228,9 +4228,7 @@
         "exit_date": "2026-11-27"
       }
     ],
-    "cooldown": {
-      "SXLU.MI": "2026-11-27"
-    }
+    "cooldown": {}
   },
   "mondo": {
     "positions": [],
@@ -6211,9 +6209,6 @@
         "exit_date": "2026-11-27"
       }
     ],
-    "cooldown": {
-      "WCOS.MI": "2026-11-26",
-      "WCOD.MI": "2026-11-27"
-    }
+    "cooldown": {}
   }
 }
