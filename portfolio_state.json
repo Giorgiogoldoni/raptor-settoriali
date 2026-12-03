@@ -1,6 +1,36 @@
 {
   "europa": {
-    "positions": [],
+    "positions": [
+      {
+        "ticker": "DFSV.DE",
+        "label": "DFSV",
+        "name": "SPDR S&P Eu Defence",
+        "entry_date": "2026-12-03",
+        "entry_price": 10.136,
+        "current_price": 10.136,
+        "target_price": 10.6428,
+        "current_gain_pct": 0.0,
+        "days_held": 0,
+        "pre_alert": false,
+        "target_hit": false,
+        "pre_rs_alert": false,
+        "signal": "BUY2",
+        "size": "70%",
+        "score": 103.0,
+        "rs_er": 0.7452,
+        "rs_trend": "GRIGIO",
+        "rs_baff": 10,
+        "rs_kpct": 2.2,
+        "rs_above": true,
+        "sec_above": true,
+        "sec_er": 0.5044,
+        "sar_bullish": true,
+        "vortex_bullish": true,
+        "rvi_bullish": false,
+        "weight_pct": 100.0,
+        "warning": null
+      }
+    ],
     "history": [
       {
         "ticker": "STQX.MI",
