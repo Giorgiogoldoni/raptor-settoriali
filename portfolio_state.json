@@ -10,8 +10,8 @@
         "current_price": 10.596,
         "target_price": 10.6428,
         "current_gain_pct": 4.54,
-        "days_held": 6,
-        "pre_alert": false,
+        "days_held": 8,
+        "pre_alert": true,
         "target_hit": false,
         "pre_rs_alert": false,
         "signal": "BUY2",
@@ -27,7 +27,7 @@
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": true,
-        "weight_pct": 39.1,
+        "weight_pct": 38.1,
         "warning": null
       },
       {
@@ -39,8 +39,8 @@
         "current_price": 439.6,
         "target_price": 463.68,
         "current_gain_pct": -0.45,
-        "days_held": 5,
-        "pre_alert": false,
+        "days_held": 7,
+        "pre_alert": true,
         "target_hit": false,
         "pre_rs_alert": false,
         "signal": "BUY2",
@@ -56,7 +56,7 @@
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": true,
-        "weight_pct": 26.1,
+        "weight_pct": 25.4,
         "warning": null
       },
       {
@@ -68,24 +68,24 @@
         "current_price": 388.1,
         "target_price": 407.1375,
         "current_gain_pct": 0.09,
-        "days_held": 5,
-        "pre_alert": false,
+        "days_held": 7,
+        "pre_alert": true,
         "target_hit": false,
         "pre_rs_alert": false,
         "signal": "BUY2",
         "size": "70%",
-        "score": 65.0,
-        "rs_er": 0.3047,
+        "score": 72.7,
+        "rs_er": 0.4114,
         "rs_trend": "GRIGIO",
-        "rs_baff": 8,
-        "rs_kpct": 0.91,
+        "rs_baff": 9,
+        "rs_kpct": 1.01,
         "rs_above": true,
         "sec_above": true,
         "sec_er": 1.0,
         "sar_bullish": true,
         "vortex_bullish": false,
         "rvi_bullish": false,
-        "weight_pct": 22.2,
+        "weight_pct": 24.2,
         "warning": null
       },
       {
@@ -97,7 +97,7 @@
         "current_price": 80.48,
         "target_price": 84.504,
         "current_gain_pct": 0.0,
-        "days_held": 0,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
         "pre_rs_alert": false,
@@ -114,7 +114,7 @@
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": false,
-        "weight_pct": 12.6,
+        "weight_pct": 12.3,
         "warning": null
       }
     ],
@@ -2397,10 +2397,7 @@
         "exit_date": "2026-12-09"
       }
     ],
-    "cooldown": {
-      "STUX.MI": "2026-12-08",
-      "STWX.MI": "2026-12-09"
-    }
+    "cooldown": {}
   },
   "usa": {
     "positions": [
@@ -2413,8 +2410,8 @@
         "current_price": 46.94,
         "target_price": 49.1557,
         "current_gain_pct": 0.27,
-        "days_held": 5,
-        "pre_alert": false,
+        "days_held": 7,
+        "pre_alert": true,
         "target_hit": false,
         "pre_rs_alert": false,
         "signal": "BUY3",
@@ -4543,10 +4540,7 @@
         "exit_date": "2026-12-08"
       }
     ],
-    "cooldown": {
-      "SXLI.MI": "2026-12-08",
-      "SXLB.MI": "2026-12-08"
-    }
+    "cooldown": {}
   },
   "mondo": {
     "positions": [
@@ -4559,24 +4553,24 @@
         "current_price": 72.48,
         "target_price": 77.658,
         "current_gain_pct": -2.0,
-        "days_held": 2,
+        "days_held": 4,
         "pre_alert": false,
         "target_hit": false,
         "pre_rs_alert": false,
         "signal": "WATCH",
         "size": "\u2014",
-        "score": 65.9,
-        "rs_er": 0.0635,
-        "rs_trend": "GRIGIO",
+        "score": 50.5,
+        "rs_er": 0.0711,
+        "rs_trend": "VERDE",
         "rs_baff": 5,
-        "rs_kpct": 1.43,
+        "rs_kpct": 1.16,
         "rs_above": true,
         "sec_above": false,
         "sec_er": 0.5795,
         "sar_bullish": true,
-        "vortex_bullish": false,
+        "vortex_bullish": true,
         "rvi_bullish": true,
-        "weight_pct": 34.5,
+        "weight_pct": 21.7,
         "warning": null
       },
       {
@@ -4588,24 +4582,24 @@
         "current_price": 65.34,
         "target_price": 69.1005,
         "current_gain_pct": -0.71,
-        "days_held": 2,
+        "days_held": 4,
         "pre_alert": false,
         "target_hit": false,
         "pre_rs_alert": false,
         "signal": "WATCH",
         "size": "\u2014",
-        "score": 61.9,
-        "rs_er": 0.1677,
+        "score": 57.0,
+        "rs_er": 0.2262,
         "rs_trend": "VERDE",
-        "rs_baff": 4,
-        "rs_kpct": 1.95,
+        "rs_baff": 3,
+        "rs_kpct": 1.4,
         "rs_above": true,
         "sec_above": false,
         "sec_er": 0.5014,
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": false,
-        "weight_pct": 32.4,
+        "weight_pct": 24.5,
         "warning": null
       },
       {
@@ -4617,24 +4611,53 @@
         "current_price": 80.35,
         "target_price": 84.3675,
         "current_gain_pct": 0.0,
-        "days_held": 2,
+        "days_held": 4,
         "pre_alert": false,
         "target_hit": false,
         "pre_rs_alert": false,
         "signal": "BUY1",
         "size": "30-40%",
-        "score": 63.1,
-        "rs_er": 0.2097,
+        "score": 62.9,
+        "rs_er": 0.2208,
         "rs_trend": "VERDE",
         "rs_baff": 3,
-        "rs_kpct": 2.47,
+        "rs_kpct": 2.3,
         "rs_above": true,
         "sec_above": true,
         "sec_er": 1.0,
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": false,
-        "weight_pct": 33.1,
+        "weight_pct": 27.0,
+        "warning": null
+      },
+      {
+        "ticker": "WTEL.MI",
+        "label": "WTEL",
+        "name": "SPDR MSCI Wld Comm Services",
+        "entry_date": "2026-12-11",
+        "entry_price": 71.02,
+        "current_price": 71.02,
+        "target_price": 74.571,
+        "current_gain_pct": 0.0,
+        "days_held": 0,
+        "pre_alert": false,
+        "target_hit": false,
+        "pre_rs_alert": false,
+        "signal": "BUY1",
+        "size": "30-40%",
+        "score": 62.4,
+        "rs_er": 0.065,
+        "rs_trend": "GRIGIO",
+        "rs_baff": 3,
+        "rs_kpct": 3.33,
+        "rs_above": true,
+        "sec_above": true,
+        "sec_er": 1.0,
+        "sar_bullish": true,
+        "vortex_bullish": false,
+        "rvi_bullish": true,
+        "weight_pct": 26.8,
         "warning": null
       }
     ],
@@ -6714,8 +6737,6 @@
         "exit_date": "2026-12-08"
       }
     ],
-    "cooldown": {
-      "WIND.MI": "2026-12-08"
-    }
+    "cooldown": {}
   }
 }
