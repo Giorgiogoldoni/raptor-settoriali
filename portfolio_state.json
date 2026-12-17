@@ -7,23 +7,23 @@
         "name": "SPDR MSCI Eu Comm Services",
         "entry_date": "2026-12-09",
         "entry_price": 80.48,
-        "current_price": 80.5,
+        "current_price": 80.67,
         "target_price": 84.504,
-        "current_gain_pct": 0.02,
-        "days_held": 7,
+        "current_gain_pct": 0.24,
+        "days_held": 8,
         "pre_alert": true,
         "target_hit": false,
         "pre_rs_alert": false,
         "signal": "WATCH",
         "size": "\u2014",
-        "score": 96.4,
-        "rs_er": 0.9125,
+        "score": 89.0,
+        "rs_er": 0.7687,
         "rs_trend": "VERDE",
-        "rs_baff": 6,
-        "rs_kpct": 2.71,
+        "rs_baff": 7,
+        "rs_kpct": 1.44,
         "rs_above": true,
         "sec_above": true,
-        "sec_er": 0.2645,
+        "sec_er": 0.3063,
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": false,
@@ -2410,8 +2410,6 @@
       }
     ],
     "cooldown": {
-      "DFSV.DE": "2026-12-15",
-      "STPX.MI": "2026-12-15",
       "STQX.MI": "2026-12-16"
     }
   },
@@ -4559,42 +4557,10 @@
         "exit_date": "2026-12-15"
       }
     ],
-    "cooldown": {
-      "SXLC.MI": "2026-12-15"
-    }
+    "cooldown": {}
   },
   "mondo": {
-    "positions": [
-      {
-        "ticker": "WTEL.MI",
-        "label": "WTEL",
-        "name": "SPDR MSCI Wld Comm Services",
-        "entry_date": "2026-12-11",
-        "entry_price": 71.02,
-        "current_price": 69.99,
-        "target_price": 74.571,
-        "current_gain_pct": -1.45,
-        "days_held": 5,
-        "pre_alert": false,
-        "target_hit": false,
-        "pre_rs_alert": false,
-        "signal": "WATCH",
-        "size": "\u2014",
-        "score": 99.4,
-        "rs_er": 0.7611,
-        "rs_trend": "VERDE",
-        "rs_baff": 8,
-        "rs_kpct": 1.71,
-        "rs_above": true,
-        "sec_above": false,
-        "sec_er": 0.588,
-        "sar_bullish": true,
-        "vortex_bullish": false,
-        "rvi_bullish": true,
-        "weight_pct": 100.0,
-        "warning": null
-      }
-    ],
+    "positions": [],
     "history": [
       {
         "ticker": "WIND.MI",
@@ -6768,11 +6734,43 @@
         "exit_price": 64.64,
         "final_gain_pct": -1.78,
         "exit_date": "2026-12-15"
+      },
+      {
+        "ticker": "WTEL.MI",
+        "label": "WTEL",
+        "name": "SPDR MSCI Wld Comm Services",
+        "entry_date": "2026-12-11",
+        "entry_price": 71.02,
+        "current_price": 69.99,
+        "target_price": 74.571,
+        "current_gain_pct": -1.45,
+        "days_held": 5,
+        "pre_alert": false,
+        "target_hit": false,
+        "pre_rs_alert": false,
+        "signal": "WATCH",
+        "size": "\u2014",
+        "score": 99.4,
+        "rs_er": 0.7611,
+        "rs_trend": "VERDE",
+        "rs_baff": 8,
+        "rs_kpct": 1.71,
+        "rs_above": true,
+        "sec_above": false,
+        "sec_er": 0.588,
+        "sar_bullish": true,
+        "vortex_bullish": false,
+        "rvi_bullish": true,
+        "weight_pct": 100.0,
+        "warning": null,
+        "exit_reason": "EXIT3 \u2014 Score < 35 o 2+ condizioni negative",
+        "exit_price": 69.99,
+        "final_gain_pct": -1.45,
+        "exit_date": "2026-12-17"
       }
     ],
     "cooldown": {
-      "WMAT.MI": "2026-12-15",
-      "WUTI.MI": "2026-12-15"
+      "WTEL.MI": "2026-12-17"
     }
   }
 }
