@@ -1,6 +1,36 @@
 {
   "europa": {
-    "positions": [],
+    "positions": [
+      {
+        "ticker": "STTX.MI",
+        "label": "STTX",
+        "name": "SPDR MSCI Eu Comm Services",
+        "entry_date": "2026-12-21",
+        "entry_price": 82.62,
+        "current_price": 82.62,
+        "target_price": 86.751,
+        "current_gain_pct": 0.0,
+        "days_held": 0,
+        "pre_alert": false,
+        "target_hit": false,
+        "pre_rs_alert": false,
+        "signal": "BUY1",
+        "size": "30-40%",
+        "score": 98.5,
+        "rs_er": 0.6672,
+        "rs_trend": "VERDE",
+        "rs_baff": 8,
+        "rs_kpct": 1.84,
+        "rs_above": true,
+        "sec_above": true,
+        "sec_er": 0.4107,
+        "sar_bullish": true,
+        "vortex_bullish": true,
+        "rvi_bullish": true,
+        "weight_pct": 100.0,
+        "warning": null
+      }
+    ],
     "history": [
       {
         "ticker": "STQX.MI",
@@ -2412,12 +2442,40 @@
         "exit_date": "2026-12-18"
       }
     ],
-    "cooldown": {
-      "STTX.MI": "2026-12-18"
-    }
+    "cooldown": {}
   },
   "usa": {
-    "positions": [],
+    "positions": [
+      {
+        "ticker": "SXLC.MI",
+        "label": "SXLC",
+        "name": "SPDR S&P US Comm Services",
+        "entry_date": "2026-12-21",
+        "entry_price": 49.93,
+        "current_price": 49.93,
+        "target_price": 52.4265,
+        "current_gain_pct": 0.0,
+        "days_held": 0,
+        "pre_alert": false,
+        "target_hit": false,
+        "pre_rs_alert": false,
+        "signal": "BUY2",
+        "size": "70%",
+        "score": 65.0,
+        "rs_er": 0.6418,
+        "rs_trend": "VERDE",
+        "rs_baff": 0,
+        "rs_kpct": 2.95,
+        "rs_above": true,
+        "sec_above": true,
+        "sec_er": 0.5763,
+        "sar_bullish": true,
+        "vortex_bullish": true,
+        "rvi_bullish": false,
+        "weight_pct": 100.0,
+        "warning": null
+      }
+    ],
     "history": [
       {
         "ticker": "SXLI.MI",
@@ -6772,8 +6830,6 @@
         "exit_date": "2026-12-17"
       }
     ],
-    "cooldown": {
-      "WTEL.MI": "2026-12-17"
-    }
+    "cooldown": {}
   }
 }
