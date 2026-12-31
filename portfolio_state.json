@@ -10,7 +10,7 @@
         "current_price": 331.7,
         "target_price": 347.7075,
         "current_gain_pct": 0.17,
-        "days_held": 0,
+        "days_held": 1,
         "pre_alert": false,
         "target_hit": false,
         "pre_rs_alert": false,
@@ -2508,10 +2508,7 @@
         "exit_date": "2026-12-29"
       }
     ],
-    "cooldown": {
-      "STTX.MI": "2026-12-29",
-      "DFSV.DE": "2026-12-29"
-    }
+    "cooldown": {}
   },
   "usa": {
     "positions": [
@@ -2524,7 +2521,7 @@
         "current_price": 48.255,
         "target_price": 50.6887,
         "current_gain_pct": -0.04,
-        "days_held": 0,
+        "days_held": 1,
         "pre_alert": false,
         "target_hit": false,
         "pre_rs_alert": false,
@@ -4768,7 +4765,7 @@
         "current_price": 73.17,
         "target_price": 76.944,
         "current_gain_pct": -0.15,
-        "days_held": 0,
+        "days_held": 1,
         "pre_alert": false,
         "target_hit": false,
         "pre_rs_alert": false,
@@ -4785,7 +4782,36 @@
         "sar_bullish": true,
         "vortex_bullish": true,
         "rvi_bullish": true,
-        "weight_pct": 100.0,
+        "weight_pct": 53.8,
+        "warning": null
+      },
+      {
+        "ticker": "WTEL.MI",
+        "label": "WTEL",
+        "name": "SPDR MSCI Wld Comm Services",
+        "entry_date": "2026-12-31",
+        "entry_price": 75.66,
+        "current_price": 75.66,
+        "target_price": 79.443,
+        "current_gain_pct": 0.0,
+        "days_held": 0,
+        "pre_alert": false,
+        "target_hit": false,
+        "pre_rs_alert": false,
+        "signal": "BUY1",
+        "size": "30-40%",
+        "score": 58.4,
+        "rs_er": 0.1088,
+        "rs_trend": "VERDE",
+        "rs_baff": 5,
+        "rs_kpct": 2.28,
+        "rs_above": true,
+        "sec_above": true,
+        "sec_er": 0.5686,
+        "sar_bullish": true,
+        "vortex_bullish": false,
+        "rvi_bullish": false,
+        "weight_pct": 46.2,
         "warning": null
       }
     ],
@@ -7030,8 +7056,6 @@
         "exit_date": "2026-12-29"
       }
     ],
-    "cooldown": {
-      "WTEL.MI": "2026-12-29"
-    }
+    "cooldown": {}
   }
 }
