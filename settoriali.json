@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T22:44:41.155422+01:00",
-  "updated_display": "31/12/2026 22:44 CET",
+  "updated_at": "2027-01-01T16:39:37.544103+01:00",
+  "updated_display": "01/01/2027 16:39 CET",
   "vix": null,
   "vstoxx": null,
   "regime": "NORMALE",
@@ -22,7 +22,7 @@
           "current_price": 331.7,
           "target_price": 347.7075,
           "current_gain_pct": 0.17,
-          "days_held": 1,
+          "days_held": 2,
           "pre_alert": false,
           "target_hit": false,
           "pre_rs_alert": false,
@@ -791,7 +791,7 @@
           "current_price": 48.255,
           "target_price": 50.6887,
           "current_gain_pct": -0.04,
-          "days_held": 1,
+          "days_held": 2,
           "pre_alert": false,
           "target_hit": false,
           "pre_rs_alert": false,
@@ -813,9 +813,7 @@
         }
       ],
       "use_xeon": false,
-      "cooldown": {
-        "SXLC.MI": "2026-12-30"
-      },
+      "cooldown": {},
       "watchlist": [
         {
           "ticker": "SXLC.MI",
@@ -1526,7 +1524,7 @@
           "current_price": 73.17,
           "target_price": 76.944,
           "current_gain_pct": -0.15,
-          "days_held": 1,
+          "days_held": 2,
           "pre_alert": false,
           "target_hit": false,
           "pre_rs_alert": false,
@@ -1555,7 +1553,7 @@
           "current_price": 75.66,
           "target_price": 79.443,
           "current_gain_pct": 0.0,
-          "days_held": 0,
+          "days_held": 1,
           "pre_alert": false,
           "target_hit": false,
           "pre_rs_alert": false,

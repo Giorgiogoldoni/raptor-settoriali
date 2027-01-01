@@ -10,7 +10,7 @@
         "current_price": 331.7,
         "target_price": 347.7075,
         "current_gain_pct": 0.17,
-        "days_held": 1,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
         "pre_rs_alert": false,
@@ -2521,7 +2521,7 @@
         "current_price": 48.255,
         "target_price": 50.6887,
         "current_gain_pct": -0.04,
-        "days_held": 1,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
         "pre_rs_alert": false,
@@ -4750,9 +4750,7 @@
         "exit_date": "2026-12-30"
       }
     ],
-    "cooldown": {
-      "SXLC.MI": "2026-12-30"
-    }
+    "cooldown": {}
   },
   "mondo": {
     "positions": [
@@ -4765,7 +4763,7 @@
         "current_price": 73.17,
         "target_price": 76.944,
         "current_gain_pct": -0.15,
-        "days_held": 1,
+        "days_held": 2,
         "pre_alert": false,
         "target_hit": false,
         "pre_rs_alert": false,
@@ -4794,7 +4792,7 @@
         "current_price": 75.66,
         "target_price": 79.443,
         "current_gain_pct": 0.0,
-        "days_held": 0,
+        "days_held": 1,
         "pre_alert": false,
         "target_hit": false,
         "pre_rs_alert": false,
